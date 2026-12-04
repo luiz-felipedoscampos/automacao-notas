@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nota>
+  <numero>001</numero>
+  <data>2026-11-03</data>
+  <cliente>Padaria Exemplo</cliente>
+  <servico>Manutenção de computador</servico>
+  <valor>180.00</valor>
+</nota>
